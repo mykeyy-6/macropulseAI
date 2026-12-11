@@ -1,0 +1,143 @@
+{
+  "train_samples": 1688,
+  "test_samples": 423,
+  "classes": [
+    "Insufficient_Weight",
+    "Normal_Weight",
+    "Obesity_Type_I",
+    "Obesity_Type_II",
+    "Obesity_Type_III",
+    "Overweight_Level_I",
+    "Overweight_Level_II"
+  ],
+  "models": [
+    {
+      "Model": "Support Vector Machine (SVC)",
+      "Best_Params": {
+        "C": 10.0,
+        "kernel": "linear"
+      },
+      "CV_Accuracy": 0.9627,
+      "Test_Accuracy": 0.9622,
+      "Macro_Precision": 0.9615,
+      "Macro_Recall": 0.9621,
+      "Macro_F1": 0.9616,
+      "ROC_AUC_OvR": 0.9989
+    },
+    {
+      "Model": "Logistic Regression",
+      "Best_Params": {
+        "C": 50.0
+      },
+      "CV_Accuracy": 0.9562,
+      "Test_Accuracy": 0.9456,
+      "Macro_Precision": 0.9442,
+      "Macro_Recall": 0.9454,
+      "Macro_F1": 0.9445,
+      "ROC_AUC_OvR": 0.9969
+    },
+    {
+      "Model": "Random Forest",
+      "Best_Params": {
+        "max_depth": 20,
+        "n_estimators": 300
+      },
+      "CV_Accuracy": 0.9342,
+      "Test_Accuracy": 0.9385,
+      "Macro_Precision": 0.9417,
+      "Macro_Recall": 0.937,
+      "Macro_F1": 0.9383,
+      "ROC_AUC_OvR": 0.9948
+    },
+    {
+      "Model": "Decision Tree",
+      "Best_Params": {
+        "max_depth": 15,
+        "min_samples_split": 2
+      },
+      "CV_Accuracy": 0.9253,
+      "Test_Accuracy": 0.9149,
+      "Macro_Precision": 0.9157,
+      "Macro_Recall": 0.9118,
+      "Macro_F1": 0.9133,
+      "ROC_AUC_OvR": 0.9488
+    }
+  ],
+  "winning_model": "Support Vector Machine (SVC)",
+  "top_15_features": [
+    {
+      "Feature": "Weight",
+      "Importance": 0.7626477541371158
+    },
+    {
+      "Feature": "Height",
+      "Importance": 0.3553191489361701
+    },
+    {
+      "Feature": "Age",
+      "Importance": 0.027659574468085035
+    },
+    {
+      "Feature": "NCP",
+      "Importance": 0.02647754137115832
+    },
+    {
+      "Feature": "CALC_Sometimes",
+      "Importance": 0.009692671394798957
+    },
+    {
+      "Feature": "CALC_no",
+      "Importance": 0.005200945626477449
+    },
+    {
+      "Feature": "CAEC_Frequently",
+      "Importance": 0.004964539007092095
+    },
+    {
+      "Feature": "CALC_Frequently",
+      "Importance": 0.004964539007092095
+    },
+    {
+      "Feature": "CH2O",
+      "Importance": 0.004255319148936088
+    },
+    {
+      "Feature": "MTRANS_Walking",
+      "Importance": 0.0026004728132386747
+    },
+    {
+      "Feature": "MTRANS_Bike",
+      "Importance": 0.0023640661938533203
+    },
+    {
+      "Feature": "Gender_Male",
+      "Importance": 0.0021276595744680105
+    },
+    {
+      "Feature": "Gender_Female",
+      "Importance": 0.0021276595744680105
+    },
+    {
+      "Feature": "CAEC_no",
+      "Importance": 0.0007092198581559961
+    },
+    {
+      "Feature": "MTRANS_Public_Transportation",
+      "Importance": 0.0007092198581559961
+    }
+  ],
+  "ablation": {
+    "model": "Support Vector Machine (SVC)",
+    "full_16_test_accuracy": 0.9622,
+    "full_16_macro_f1": 0.9616,
+    "lifestyle_14_best_params": {
+      "C": 10.0,
+      "kernel": "rbf"
+    },
+    "lifestyle_14_cv_accuracy": 0.8033,
+    "lifestyle_14_test_accuracy": 0.7991,
+    "lifestyle_14_macro_f1": 0.795,
+    "lifestyle_14_roc_auc": 0.9606,
+    "random_baseline_accuracy": 0.1429
+  }
+}
